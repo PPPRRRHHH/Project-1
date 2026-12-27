@@ -2,32 +2,32 @@
 :root {
   color-scheme: light;
 
-  --ink: #2b2204;            /* main text */
-  --muted: #5c4d1c;          /* secondary text */
-  --note: #6b5a24;           /* small footnote text */
-  --accent: #a16207;         /* strong highlight */
-  --accent-soft: #854d0e;    /* links */
-  --accent-pale: #854d0e;    /* middle of heading gradient */
-  --sparkle: #ca8a04;
-  --eyebrow: #713f12;
-  --nav-text: #4a3b0c;
-  --quote-text: #4a3b0c;
-  --card-text: #4a3b0c;
+  --ink: #1e0b3b;            /* main text */
+  --muted: #54407a;          /* secondary text */
+  --note: #66528c;           /* small footnote text */
+  --accent: #9333ea;         /* strong highlight */
+  --accent-soft: #7e22ce;    /* links */
+  --accent-pale: #7e22ce;    /* middle of heading gradient */
+  --sparkle: #a855f7;
+  --eyebrow: #6b21a8;
+  --nav-text: #3f2a63;
+  --quote-text: #3f2a63;
+  --card-text: #3f2a63;
 
-  --bg-start: #fef9c3;       /* also set in each page's theme-color meta tag */
-  --bg-middle: #fef08a;
-  --bg-end: #fefce8;
-  --glow-top: #facc1566;
-  --glow-bottom: #fbbf2450;
-  --nav-active-bg: #facc1566;
-  --nav-active-border: #a1620799;
+  --bg-start: #f3e8ff;       /* also set in each page's theme-color meta tag */
+  --bg-middle: #e2ccff;
+  --bg-end: #faf5ff;
+  --glow-top: #c084fc66;
+  --glow-bottom: #a78bfa50;
+  --nav-active-bg: #c084fc66;
+  --nav-active-border: #9333ea99;
 
-  --line: #713f122e;         /* borders and dividers */
-  --ring: #a1620709;         /* faint circles on Home */
+  --line: #6b21a82e;         /* borders and dividers */
+  --ring: #9333ea09;         /* faint circles on Home */
   --panel: #ffffff80;        /* quote and contact boxes */
   --card-start: #ffffffb3;   /* main card gradient */
   --card-end: #ffffff73;
-  --card-shadow: #713f1226;
+  --card-shadow: #6b21a826;
 }
 
 /* ---------- Shared by every page ---------- */
