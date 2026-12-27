@@ -345,6 +345,30 @@ nav a[aria-current=page] {
   text-shadow: 0 1px 14px #0008;
 }
 
+/* ---------- Home and Gallery cards share one height (not on phones) ---------- */
+@media (min-width: 681px) {
+  .page-home main,
+  .page-gallery main {
+    min-height: 46rem;
+  }
+
+  .page-home main {
+    align-content: center;
+  }
+
+  .page-gallery main {
+    display: flex;
+    flex-direction: column;
+    padding-block: 3rem;
+  }
+
+  .page-gallery h1 { font-size: clamp(3rem, 8vw, 5.25rem); }
+  .page-gallery .intro { margin: 1rem 0 1.4rem; }
+  .page-gallery .grid { flex: 1; }
+  .page-gallery .tile { min-height: 6.5rem; }
+  .page-gallery nav { margin-top: 1.5rem; }
+}
+
 /* ---------- Animations ---------- */
 @keyframes arrive {
   from { opacity: 0; transform: translateY(12px); }
