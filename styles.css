@@ -1,33 +1,34 @@
 /* ---------- Theme colors: change these to recolor the whole site ---------- */
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
-  --ink: #1e0b3b;            /* main text */
-  --muted: #54407a;          /* secondary text */
-  --note: #66528c;           /* small footnote text */
-  --accent: #9333ea;         /* strong highlight */
-  --accent-soft: #7e22ce;    /* links */
-  --accent-pale: #7e22ce;    /* middle of heading gradient */
-  --sparkle: #a855f7;
-  --eyebrow: #6b21a8;
-  --nav-text: #3f2a63;
-  --quote-text: #3f2a63;
-  --card-text: #3f2a63;
+  --ink: #f4f8ff;            /* main text */
+  --muted: #a3b3cc;          /* secondary text */
+  --note: #8496b3;           /* small footnote text */
+  --accent: #60a5fa;         /* strong highlight */
+  --accent-soft: #93c5fd;    /* links */
+  --accent-pale: #bfdbfe;    /* middle of heading gradient */
+  --sparkle: #dbeafe;
+  --eyebrow: #c7ddfb;
+  --nav-text: #d6e6fb;
+  --quote-text: #d8e6f7;
+  --card-text: #d3e0f0;
 
-  --bg-start: #f3e8ff;       /* also set in each page's theme-color meta tag */
-  --bg-middle: #e2ccff;
-  --bg-end: #faf5ff;
-  --glow-top: #c084fc66;
-  --glow-bottom: #a78bfa50;
-  --nav-active-bg: #c084fc66;
-  --nav-active-border: #9333ea99;
+  --bg-start: #0a1526;       /* also set in each page's theme-color meta tag */
+  --bg-middle: #0f2140;
+  --bg-end: #0b1628;
+  --glow-top: #1d4ed866;
+  --glow-bottom: #0e749060;
+  --nav-active-bg: #60a5fa20;
+  --nav-active-border: #93c5fd66;
 
-  --line: #6b21a82e;         /* borders and dividers */
-  --ring: #9333ea09;         /* faint circles on Home */
-  --panel: #ffffff80;        /* quote and contact boxes */
-  --card-start: #ffffffb3;   /* main card gradient */
-  --card-end: #ffffff73;
-  --card-shadow: #6b21a826;
+  --line: #ffffff1c;         /* borders and dividers */
+  --ring: #ffffff04;         /* faint circles on Home */
+  --panel: #ffffff08;        /* quote and contact boxes */
+  --card-start: #ffffff0c;   /* main card gradient */
+  --card-end: #ffffff04;
+  --card-shadow: #05051066;
+  --card-edge: #ffffff12;    /* thin highlight along the card top */
 }
 
 /* ---------- Shared by every page ---------- */
@@ -55,7 +56,7 @@ main {
   border: 1px solid var(--line);
   border-radius: 2rem;
   background: linear-gradient(145deg, var(--card-start), var(--card-end));
-  box-shadow: 0 30px 100px var(--card-shadow), inset 0 1px #ffffff;
+  box-shadow: 0 30px 100px var(--card-shadow), inset 0 1px var(--card-edge);
   backdrop-filter: blur(18px);
   animation: arrive .7s ease both;
 }
