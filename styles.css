@@ -345,14 +345,10 @@ nav a[aria-current=page] {
   text-shadow: 0 1px 14px #0008;
 }
 
-/* ---------- Home and Gallery cards share one height (not on phones) ---------- */
+/* ---------- All cards share one height (not on phones) ---------- */
 @media (min-width: 681px) {
-  .page-home main,
-  .page-gallery main {
-    min-height: 46rem;
-  }
-
-  .page-home main {
+  main {
+    min-height: 47rem;
     align-content: center;
   }
 
